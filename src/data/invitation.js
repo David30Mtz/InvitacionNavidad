@@ -7,7 +7,7 @@ export const invitation = {
   address: 'Ubicación por confirmar',
   mapUrl: '',
   whatsapp: '', // 52 + número mexicano de 10 dígitos, sin espacios
- music: '/audio/navidad.mp3', // '/audio/musica.mp3' si tienes permiso para utilizarla
+  music: '/audio/navidad.mp3', // '/audio/musica.mp3' si tienes permiso para utilizarla
   dress: 'Un toque navideño',
   message: 'Que esta noche nos encuentre juntos, compartiendo risas, abrazos y esos pequeños momentos que se convierten en grandes recuerdos.',
   agenda: [

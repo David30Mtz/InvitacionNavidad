@@ -2438,3 +2438,157 @@
   }
 
 }
+
+/* ========================================
+   GRAN FINAL — FULLSCREEN MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+
+  .cm-finale.cm-grand-finale {
+    height: 100svh;
+    min-height: 100svh;
+
+    padding:
+      clamp(32px, 6svh, 55px)
+      18px
+      clamp(65px, 10svh, 90px);
+
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  .cm-grand-finale .cm-finale-content {
+    width: 100%;
+    max-width: 360px;
+  }
+
+  /* Encabezado */
+
+  .cm-finale-content .eyebrow {
+    font-size: .52rem;
+    letter-spacing: .18em;
+  }
+
+  /* Árbol navideño */
+
+  .cm-finale-tree {
+    width: min(145px, 19svh, 45vw);
+    margin: 5px auto;
+  }
+
+  /* Título principal */
+
+  .cm-grand-finale .cm-finale-title {
+    font-size: clamp(2.5rem, 7svh, 3.6rem);
+    line-height: .95;
+    margin: 5px auto;
+  }
+
+  /* Separador dorado */
+
+  .cm-grand-finale .divider {
+    margin: 10px auto;
+  }
+
+  /* Mensaje de despedida */
+
+  .cm-grand-finale .cm-finale-message {
+    max-width: 310px;
+    font-size: clamp(.8rem, 1.9svh, .95rem);
+    line-height: 1.5;
+    margin: 10px auto 14px;
+  }
+
+  /* Botón de fuegos artificiales */
+
+  .cm-replay-button {
+    min-height: 44px;
+    padding: 8px 16px;
+    font-size: .7rem;
+  }
+
+  /* Compartir invitación */
+
+  .cm-finale-share {
+    margin: 7px auto 0;
+  }
+
+  .cm-finale-share .share-invite {
+    margin: 0 auto;
+  }
+
+  .cm-finale-share .button {
+    min-height: 44px;
+    padding: 8px 18px;
+    font-size: .78rem;
+  }
+
+  .cm-finale-share .share-status {
+    margin-top: 4px !important;
+  }
+
+  /* Firma Red Orbe Studio */
+
+  .cm-finale-brand {
+    gap: 4px;
+    margin: 12px auto 0;
+  }
+
+  .cm-finale-brand > span {
+    font-size: 15px;
+  }
+
+  .cm-finale-brand p {
+    font-size: .72rem;
+  }
+
+  .cm-finale-brand strong {
+    font-size: .6rem;
+  }
+
+  .cm-finale-brand small {
+    font-size: .43rem;
+  }
+
+  /* Pueblo navideño */
+
+  .cm-grand-finale .winter-village {
+    height: clamp(50px, 9svh, 80px);
+  }
+
+  /* Guirnalda superior */
+
+  .cm-grand-finale .lights {
+    height: 45px;
+  }
+
+  .cm-grand-finale .lights svg {
+    height: 45px;
+  }
+
+  /* Marco dorado */
+
+  .cm-grand-finale::before {
+    inset: 8px;
+  }
+}
+
+/* Pantallas especialmente pequeñas:
+   priorizar que ningún contenido se recorte. */
+
+@media (max-width: 600px) and (max-height: 690px) {
+
+  .cm-finale.cm-grand-finale {
+    height: auto;
+    min-height: 100svh;
+  }
+
+  .cm-finale-tree {
+    width: 110px;
+  }
+
+  .cm-grand-finale .cm-finale-title {
+    font-size: 2.5rem;
+  }
+}
